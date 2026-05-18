@@ -93,7 +93,7 @@ def get_mask(view_num, data_len, missing_rate):
 
     return matrix.astype(np.int64)
 
-path = '../../../datasets/'
+path = '../datasets/'
 def loadData(data_name):
     """
     Load multi-view dataset from .mat file with consistent data structure
@@ -123,15 +123,15 @@ def loadData(data_name):
             'label_process': ['squeeze']
         },
         'uci-digit': {
-            'feature_keys': ['mfeat_fac', 'mfeat_fou', 'mfeat_kar'],
+            'feature_base': ('X', 3),
             'n_views': 3,
-            'label_key': 'truth',
+            'label_key': 'Y',
             'label_process': ['squeeze']
         },
         'handwritten': {
             'feature_base': ('X', 6),
             'n_views': 6,
-            'label_key': 'Y',
+            'label_key': 'y',
             'transpose': True,
             'label_process': ['squeeze']
         },
@@ -162,7 +162,7 @@ def loadData(data_name):
         raise ValueError(f"Unsupported dataset format: {data_name}")
 
     config = dataset_config[dataset_type]
-    data = scipy.io.loadmat(data_name)
+    data = scipy.io.loadmat(path + data_name + '.mat')
     
     # Feature extraction
     features = np.empty((1, config['n_views']), dtype=object)
@@ -206,7 +206,7 @@ class MultiViewDataset(Dataset):
             missing_rate: Proportion of missing views (0-1)
         """
         # Load and preprocess data
-        features, gnd = loadData(path + dataname + '.mat')
+        features, gnd = loadData(dataname)
         self.num_views = features.shape[1]
         self.num_samples = len(gnd)
         
@@ -288,7 +288,7 @@ def dataset_with_info(dataname: str, missing_rate: float = 0.0) -> Tuple[
     """
     # Load and validate data
     try:
-        features, gnd = loadData(path + dataname + '.mat')
+        features, gnd = loadData(dataname)
     except Exception as e:
         raise ValueError(f"Data loading failed: {str(e)}") from e
 

@@ -103,3 +103,38 @@
 2025-03-21 21:55:19,248 - main.py - INFO - {'epoch': 300, 'acc': '0.9690', 'nmi': '0.9331', 'ari': '0.9323', 'Purity': '0.9690', 'fscore': '0.9390', 'percision': '0.0913', 'recall': '0.0900'}
 2025-03-21 21:55:47,898 - main.py - INFO - {'epoch': 400, 'acc': '0.9695', 'nmi': '0.9334', 'ari': '0.9332', 'Purity': '0.9695', 'fscore': '0.9399', 'percision': '0.0009', 'recall': '0.0009'}
 2025-03-21 21:56:20,811 - main.py - INFO - {'epoch': 500, 'acc': '0.9730', 'nmi': '0.9402', 'ari': '0.9411', 'Purity': '0.9730', 'fscore': '0.9469', 'percision': '0.0009', 'recall': '0.0009'}
+2026-05-18 09:52:01,683 - main.py - INFO - Namespace(batch_size=1024, dataset='uci-digit', device='cuda:0', embedding_dim=64, hidden_dims=[1024, 1024], lr=0.0001, momentum=0, ratios=[0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3], save_flag=False, seed=10, shffule=True, topk=10, train_epochs=500, valid_epochs=100, weight_decay=0)
+2026-05-18 09:52:15,657 - main.py - INFO - {'epoch': 100, 'acc': '0.9665', 'nmi': '0.9244', 'ari': '0.9272', 'Purity': '0.9665', 'fscore': '0.9345', 'percision': '0.0048', 'recall': '0.0050'}
+2026-05-18 09:52:28,147 - main.py - INFO - {'epoch': 200, 'acc': '0.9715', 'nmi': '0.9348', 'ari': '0.9375', 'Purity': '0.9715', 'fscore': '0.9438', 'percision': '0.0030', 'recall': '0.0032'}
+2026-05-18 09:52:40,453 - main.py - INFO - {'epoch': 300, 'acc': '0.9785', 'nmi': '0.9493', 'ari': '0.9525', 'Purity': '0.9785', 'fscore': '0.9572', 'percision': '0.0908', 'recall': '0.0873'}
+2026-05-18 09:52:52,990 - main.py - INFO - {'epoch': 400, 'acc': '0.9750', 'nmi': '0.9444', 'ari': '0.9449', 'Purity': '0.9750', 'fscore': '0.9504', 'percision': '0.0023', 'recall': '0.0023'}
+2026-05-18 09:53:05,776 - main.py - INFO - {'epoch': 500, 'acc': '0.9750', 'nmi': '0.9438', 'ari': '0.9449', 'Purity': '0.9750', 'fscore': '0.9504', 'percision': '0.0859', 'recall': '0.0868'}
+2026-05-18 09:53:05,779 - main.py - INFO - Namespace(batch_size=1024, dataset='uci-digit', device='cuda:0', embedding_dim=64, hidden_dims=[1024, 1024], lr=0.0001, momentum=0, ratios=[0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3], save_flag=False, seed=10, shffule=True, topk=10, train_epochs=500, valid_epochs=100, weight_decay=0)
+2026-05-18 09:53:18,743 - main.py - INFO - {'epoch': 100, 'acc': '0.9695', 'nmi': '0.9318', 'ari': '0.9337', 'Purity': '0.9695', 'fscore': '0.9403', 'percision': '0.0009', 'recall': '0.0009'}
+2026-05-18 09:53:31,375 - main.py - INFO - {'epoch': 200, 'acc': '0.9755', 'nmi': '0.9435', 'ari': '0.9463', 'Purity': '0.9755', 'fscore': '0.9516', 'percision': '0.2630', 'recall': '0.2636'}
+2026-05-18 09:53:44,349 - main.py - INFO - {'epoch': 300, 'acc': '0.9755', 'nmi': '0.9430', 'ari': '0.9462', 'Purity': '0.9755', 'fscore': '0.9515', 'percision': '0.0004', 'recall': '0.0005'}
+2026-05-18 09:53:56,974 - main.py - INFO - {'epoch': 400, 'acc': '0.9780', 'nmi': '0.9490', 'ari': '0.9515', 'Purity': '0.9780', 'fscore': '0.9563', 'percision': '0.0860', 'recall': '0.0873'}
+2026-05-18 09:54:09,948 - main.py - INFO - {'epoch': 500, 'acc': '0.9770', 'nmi': '0.9474', 'ari': '0.9494', 'Purity': '0.9770', 'fscore': '0.9544', 'percision': '0.0908', 'recall': '0.0891'}
+2026-05-18 09:54:09,951 - main.py - INFO - Namespace(batch_size=1024, dataset='uci-digit', device='cuda:0', embedding_dim=64, hidden_dims=[1024, 1024], lr=0.0001, momentum=0, ratios=[0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3], save_flag=False, seed=10, shffule=True, topk=10, train_epochs=500, valid_epochs=100, weight_decay=0)
+2026-05-18 09:54:22,553 - main.py - INFO - {'epoch': 100, 'acc': '0.9680', 'nmi': '0.9274', 'ari': '0.9301', 'Purity': '0.9680', 'fscore': '0.9371', 'percision': '0.0036', 'recall': '0.0036'}
+2026-05-18 09:54:34,878 - main.py - INFO - {'epoch': 200, 'acc': '0.9740', 'nmi': '0.9399', 'ari': '0.9428', 'Purity': '0.9740', 'fscore': '0.9485', 'percision': '0.1817', 'recall': '0.1782'}
+2026-05-18 09:54:47,450 - main.py - INFO - {'epoch': 300, 'acc': '0.9760', 'nmi': '0.9446', 'ari': '0.9468', 'Purity': '0.9760', 'fscore': '0.9521', 'percision': '0.0911', 'recall': '0.0891'}
+2026-05-18 09:54:59,929 - main.py - INFO - {'epoch': 400, 'acc': '0.9755', 'nmi': '0.9445', 'ari': '0.9456', 'Purity': '0.9755', 'fscore': '0.9510', 'percision': '0.0815', 'recall': '0.0918'}
+2026-05-18 09:55:12,596 - main.py - INFO - {'epoch': 500, 'acc': '0.9755', 'nmi': '0.9449', 'ari': '0.9456', 'Purity': '0.9755', 'fscore': '0.9510', 'percision': '0.0914', 'recall': '0.0909'}
+2026-05-18 09:55:12,598 - main.py - INFO - Namespace(batch_size=1024, dataset='uci-digit', device='cuda:0', embedding_dim=64, hidden_dims=[1024, 1024], lr=0.0001, momentum=0, ratios=[0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3], save_flag=False, seed=10, shffule=True, topk=10, train_epochs=500, valid_epochs=100, weight_decay=0)
+2026-05-18 09:55:25,281 - main.py - INFO - {'epoch': 100, 'acc': '0.9705', 'nmi': '0.9340', 'ari': '0.9359', 'Purity': '0.9705', 'fscore': '0.9422', 'percision': '0.0027', 'recall': '0.0027'}
+2026-05-18 09:55:37,832 - main.py - INFO - {'epoch': 200, 'acc': '0.9765', 'nmi': '0.9462', 'ari': '0.9485', 'Purity': '0.9765', 'fscore': '0.9536', 'percision': '0.0901', 'recall': '0.0950'}
+2026-05-18 09:55:50,573 - main.py - INFO - {'epoch': 300, 'acc': '0.9785', 'nmi': '0.9505', 'ari': '0.9528', 'Purity': '0.9785', 'fscore': '0.9575', 'percision': '0.1799', 'recall': '0.1777'}
+2026-05-18 09:56:03,174 - main.py - INFO - {'epoch': 400, 'acc': '0.9745', 'nmi': '0.9424', 'ari': '0.9438', 'Purity': '0.9745', 'fscore': '0.9494', 'percision': '0.0879', 'recall': '0.0918'}
+2026-05-18 09:56:16,078 - main.py - INFO - {'epoch': 500, 'acc': '0.9770', 'nmi': '0.9458', 'ari': '0.9492', 'Purity': '0.9770', 'fscore': '0.9543', 'percision': '0.0935', 'recall': '0.0886'}
+2026-05-18 09:56:16,081 - main.py - INFO - Namespace(batch_size=1024, dataset='uci-digit', device='cuda:0', embedding_dim=64, hidden_dims=[1024, 1024], lr=0.0001, momentum=0, ratios=[0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3], save_flag=False, seed=10, shffule=True, topk=10, train_epochs=500, valid_epochs=100, weight_decay=0)
+2026-05-18 09:56:28,828 - main.py - INFO - {'epoch': 100, 'acc': '0.9590', 'nmi': '0.9105', 'ari': '0.9111', 'Purity': '0.9590', 'fscore': '0.9200', 'percision': '0.0022', 'recall': '0.0023'}
+2026-05-18 09:56:41,554 - main.py - INFO - {'epoch': 200, 'acc': '0.9650', 'nmi': '0.9245', 'ari': '0.9240', 'Purity': '0.9650', 'fscore': '0.9315', 'percision': '0.1757', 'recall': '0.1745'}
+2026-05-18 09:56:54,258 - main.py - INFO - {'epoch': 300, 'acc': '0.9705', 'nmi': '0.9355', 'ari': '0.9356', 'Purity': '0.9705', 'fscore': '0.9420', 'percision': '0.0911', 'recall': '0.0882'}
+2026-05-18 09:57:06,988 - main.py - INFO - {'epoch': 400, 'acc': '0.9700', 'nmi': '0.9357', 'ari': '0.9344', 'Purity': '0.9700', 'fscore': '0.9409', 'percision': '0.2756', 'recall': '0.2700'}
+2026-05-18 09:57:19,554 - main.py - INFO - {'epoch': 500, 'acc': '0.9735', 'nmi': '0.9411', 'ari': '0.9421', 'Purity': '0.9735', 'fscore': '0.9479', 'percision': '0.2748', 'recall': '0.2727'}
+ACC: ave|0.975600 std|0.001475
+NMI: ave|0.944611 std|0.002346
+PUR: ave|0.975600 std|0.001475
+ARI: ave|0.946245 std|0.003076
+Fscore: ave|0.951602 std|0.002769
